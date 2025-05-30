@@ -12,7 +12,7 @@ import java.util.Optional;
 import java.util.Random;
 
 @Service
-public class CustomerAccountServiceImpl implements CustomerAccountService{
+public class CustomerAccountServiceImpl implements CustomerAccountService {
 
     private CustomerAccountRepository customerAccountRepository;
 

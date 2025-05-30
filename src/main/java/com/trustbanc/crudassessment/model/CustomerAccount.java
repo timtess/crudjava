@@ -14,7 +14,7 @@ import javax.validation.constraints.NotNull;
 @Data
 @Entity
 @Table(name = "customer_account_number")
-public class CustomerAccount extends BaseModel {
+public class CustomerAccount extends BaseModel{
 
     @Column(length = 100)
     @JsonProperty("customer_name")

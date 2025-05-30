@@ -8,6 +8,7 @@
 		<version>2.2.1.RELEASE</version>
 		<relativePath/>
 	</parent>
+
 	<groupId>com.trustbanc</groupId>
 	<artifactId>crudassessment</artifactId>
 	<version>0.0.1-SNAPSHOT</version>

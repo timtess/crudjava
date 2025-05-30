@@ -8,7 +8,7 @@ import org.springframework.ws.server.endpoint.annotation.RequestPayload;
 import org.springframework.ws.server.endpoint.annotation.ResponsePayload;
 
 @Endpoint
-public class SoapAdditionController {
+public class SoapAdditionController{
     private static final String NAMESPACE_URI = "http://com.trustbanc.crudassessment/addition";
 
     @PayloadRoot(namespace = NAMESPACE_URI, localPart = "AdditionRequest")

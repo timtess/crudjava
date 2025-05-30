@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 @ToString
 @MappedSuperclass
 @JsonInclude(JsonInclude.Include.ALWAYS)
-public abstract class BaseModel {
+public abstract class BaseModel{
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

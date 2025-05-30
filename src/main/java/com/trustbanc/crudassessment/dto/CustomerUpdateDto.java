@@ -11,7 +11,6 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class CustomerUpdateDto {
-
     @JsonProperty("customer_name")
     private String customerName;
     @JsonProperty("customer_email")

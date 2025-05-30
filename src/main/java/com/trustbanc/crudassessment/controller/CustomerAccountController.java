@@ -18,7 +18,7 @@ public class CustomerAccountController {
     CustomerAccountService customerAccountService;
 
     @Autowired
-    public CustomerAccountController(CustomerAccountService customerAccountService) {
+    public CustomerAccountController(CustomerAccountService customerAccountService){
         this.customerAccountService = customerAccountService;
     }
 

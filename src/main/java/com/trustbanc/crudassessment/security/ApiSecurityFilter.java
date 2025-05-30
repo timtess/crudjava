@@ -12,7 +12,7 @@ import java.io.IOException;
 
 @Component
 @WebFilter("/*")
-public class ApiSecurityFilter implements Filter {
+public class ApiSecurityFilter implements Filter{
 
     private static final String API_KEY_HEADER = "API-KEY";
 

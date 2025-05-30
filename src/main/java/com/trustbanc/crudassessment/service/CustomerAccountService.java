@@ -7,7 +7,6 @@ import com.trustbanc.crudassessment.model.CustomerAccount;
 import java.util.List;
 
 public interface CustomerAccountService {
-
     CustomerAccount createAccount(AccountDto accountDto) throws Exception;
     List<CustomerAccount> getAllAccount();
     String disableAccount(String accountNumber) ;
