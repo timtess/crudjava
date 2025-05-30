@@ -11,6 +11,7 @@ import javax.validation.constraints.NotNull;
 @NoArgsConstructor
 @AllArgsConstructor
 public class AccountDto {
+
         private Long id;
         @JsonProperty("customer_name")
         private String customerName;
